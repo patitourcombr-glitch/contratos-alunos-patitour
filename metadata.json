@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Patitour - Gestão de Contratos - C PAGTO ASAAS",
+  "description": "Sistema completo para gestão de viagens pedagógicas, criação de contratos e controle de alunos para a Patitour.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
